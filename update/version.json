@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "2.1",
+  "versionCode": 9,
+  "versionName": "2.2",
   "chunks": 20,
-  "sha256": "7b6783408a7ae9ef5d8d73399d3a89729f4eb350026642ec59ae121f5db01617",
-  "notes": "Adds GitHub in-app updater: future versions download and install from inside the app. Install v2.1 manually once."
+  "sha256": "b6752822b3a51c757dd8e2543c91323abbd9a647a839b0fa11a292e5cea45a27",
+  "notes": "Settings page, compact header, collapsible categories, tile size adjuster (Very Small to Very Big), camera permission help."
 }

@@ -18,7 +18,7 @@ export/import, and in-app updates from this repo.
 Cheats disable achievements/trophies for that session (normal GTA V
 rule). The APK is debug-signed for personal install, not Play Store.
 
-## In-app updates (v2.1+)
+## In-app updates (v2.2+)
 
 This repo is the update server. On the `main` branch:
 
