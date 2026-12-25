@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "2.2",
+  "versionCode": 10,
+  "versionName": "2.3",
   "chunks": 20,
-  "sha256": "b6752822b3a51c757dd8e2543c91323abbd9a647a839b0fa11a292e5cea45a27",
-  "notes": "Settings page, compact header, collapsible categories, tile size adjuster (Very Small to Very Big), camera permission help."
+  "sha256": "39cb5f7b6a3060b4b6da22c15f192191aa6409f124b1a05521da565d2211b88b",
+  "notes": "v2.3: permanent signing key fixes update package conflict. One-time: export pins/combos, uninstall old app, install v2.3. Future updates smooth."
 }

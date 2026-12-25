@@ -16,9 +16,9 @@ export/import, and in-app updates from this repo.
 
 **Story mode only.** Never use cheats in GTA Online — ban risk.
 Cheats disable achievements/trophies for that session (normal GTA V
-rule). The APK is debug-signed for personal install, not Play Store.
+rule). The APK is signed with the project permanent release key for personal install, not Play Store.
 
-## In-app updates (v2.2+)
+## In-app updates (v2.3+)
 
 This repo is the update server. On the `main` branch:
 
