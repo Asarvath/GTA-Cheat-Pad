@@ -1,0 +1,7 @@
+{
+  "versionCode": 8,
+  "versionName": "2.1",
+  "chunks": 20,
+  "sha256": "7b6783408a7ae9ef5d8d73399d3a89729f4eb350026642ec59ae121f5db01617",
+  "notes": "Adds GitHub in-app updater: future versions download and install from inside the app. Install v2.1 manually once."
+}
