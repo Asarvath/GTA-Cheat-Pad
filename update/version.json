@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "2.3",
+  "versionCode": 11,
+  "versionName": "2.4",
   "chunks": 20,
-  "sha256": "39cb5f7b6a3060b4b6da22c15f192191aa6409f124b1a05521da565d2211b88b",
-  "notes": "v2.3: permanent signing key fixes update package conflict. One-time: export pins/combos, uninstall old app, install v2.3. Future updates smooth."
+  "sha256": "c97da809c9690faa1fe83f9cca2cc08a98c280d65592e012469cb2cb4147351e",
+  "notes": "v2.4: PC auto-start + listener status/commands \u2022 one-tap pair memory + saved-PC switcher \u2022 long-press cheat info \u2022 pinned combos in frozen row \u2022 timed scheduler \u2022 vehicle favourites \u2022 wanted quick actions \u2022 session timer + log export \u2022 home-screen widget \u2022 landscape gaming panel \u2022 GitHub backup restore \u2022 changelog"
 }
