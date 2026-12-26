@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "2.5",
+  "versionCode": 13,
+  "versionName": "2.6",
   "chunks": 20,
-  "sha256": "55329853fe89f91126d9df1def2bc6fe6398b26034606d441f0746735d6cff02",
-  "notes": "v2.5: Fixed mobile scrolling (chrome scrolls away, pinned row scrolls on landscape phones). Removed LAWYERUP/FUGITIVE quick-action row."
+  "sha256": "d07ba9ab4afc79f9e9eb9092585e71205b4c7fb5b3ed2ccb7f46b858c6687136",
+  "notes": "v2.6: AUTO group, aligned cheat dialog, PIN chip scales, Connection button fix, voice no-match retry, mission/weather/stunt presets, character reminder, Bluetooth mode, connection health + game Ready status, Wake-on-LAN, Tanglish option, tile colours, gestures, floating overlay, release notes. PC listener 2.6: Bluetooth, auto-update, game detection."
 }
